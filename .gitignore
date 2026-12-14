@@ -1,0 +1,30 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# Collector secrets, tokens, and local state (never commit)
+tokens.json
+*tokens*.json
+webhook_secret
+*webhook_secret*
+.credentials.json
+auth.json
+oauth_creds.json
+antigravity-oauth-token
+*.secret
+*.key
+*.pem
+.env
+.env.*
+last.json
+*.local.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*~
+*.swp
