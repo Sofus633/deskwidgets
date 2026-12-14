@@ -1,0 +1,22 @@
+{
+  "five_hour": {
+    "utilization": 33.333,
+    "resets_at": "2026-12-14T23:00:00Z"
+  },
+  "seven_day": null,
+  "seven_day_sonnet": null,
+  "seven_day_opus": {
+    "utilization": null,
+    "resets_at": null
+  },
+  "seven_day_oauth_apps": {
+    "utilization": 2.5,
+    "resets_at": "2026-12-20T00:00:00Z"
+  },
+  "extra_usage": {
+    "is_enabled": false,
+    "monthly_limit": null,
+    "used_credits": null,
+    "utilization": null
+  }
+}

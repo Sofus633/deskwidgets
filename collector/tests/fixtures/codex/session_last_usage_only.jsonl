@@ -1,0 +1,2 @@
+{"timestamp":"2026-12-12T15:00:00Z","type":"event_msg","payload":{"type":"token_count","info":{"last_token_usage":{"input_tokens":400,"output_tokens":100,"total_tokens":500}}}}
+{"timestamp":"2026-12-12T15:05:00Z","type":"event_msg","payload":{"type":"token_count","info":{"last_token_usage":{"input_tokens":600,"output_tokens":150,"total_tokens":750}}}}

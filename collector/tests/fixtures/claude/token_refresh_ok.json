@@ -1,0 +1,7 @@
+{
+  "token_type": "Bearer",
+  "access_token": "fixture-claude-own-access-002",
+  "refresh_token": "fixture-claude-own-refresh-002",
+  "expires_in": 28800,
+  "scope": "user:profile user:inference user:sessions:claude_code"
+}

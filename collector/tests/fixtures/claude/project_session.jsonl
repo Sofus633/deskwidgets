@@ -1,0 +1,9 @@
+{"type": "user", "timestamp": "2026-12-14T12:00:00Z", "message": {"role": "user", "content": "hello"}}
+{not valid json at all
+{"type": "assistant", "timestamp": "2026-12-14T12:00:01Z", "requestId": "req_fixture_001", "message": {"id": "msg_fixture_001", "role": "assistant", "usage": {"input_tokens": 100, "output_tokens": 15, "cache_creation_input_tokens": 50, "cache_read_input_tokens": 200}}}
+{"type": "assistant", "timestamp": "2026-12-14T12:00:03Z", "requestId": "req_fixture_001", "message": {"id": "msg_fixture_001", "role": "assistant", "usage": {"input_tokens": 100, "output_tokens": 120, "cache_creation_input_tokens": 50, "cache_read_input_tokens": 200}}}
+{"type": "assistant", "timestamp": "2026-12-13T08:00:00Z", "requestId": "req_fixture_002", "message": {"role": "assistant", "usage": {"input_tokens": 40, "output_tokens": 10, "cache_creation_input_tokens": 0, "cache_read_input_tokens": 20}}}
+{"type": "assistant", "timestamp": "2026-12-13T08:00:02Z", "requestId": "req_fixture_002", "message": {"role": "assistant", "usage": {"input_tokens": 40, "output_tokens": 60, "cache_creation_input_tokens": 0, "cache_read_input_tokens": 20}}}
+{"type": "assistant", "timestamp": "2026-12-12T15:00:00Z", "message": {"role": "assistant", "usage": {"input_tokens": 25, "output_tokens": 15}}}
+{"type": "assistant", "timestamp": "2026-12-01T10:00:00Z", "requestId": "req_fixture_old", "message": {"id": "msg_fixture_old", "role": "assistant", "usage": {"input_tokens": 500, "output_tokens": 300, "cache_creation_input_tokens": 100, "cache_read_input_tokens": 400}}}
+{"type": "assistant", "timestamp": "2026-12-14T13:00:00Z", "message": {"id": "msg_fixture_empty_usage", "usage": {}}}

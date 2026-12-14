@@ -1,0 +1,26 @@
+{
+  "five_hour": {
+    "utilization": 12.5,
+    "resets_at": "2026-12-14T22:00:00.456789+00:00"
+  },
+  "seven_day": {
+    "utilization": 40.5,
+    "resets_at": "2026-12-19T05:20:00+01:00"
+  },
+  "seven_day_sonnet": {
+    "utilization": 18.25,
+    "resets_at": "2026-12-19T04:20:00Z"
+  },
+  "seven_day_opus": {
+    "utilization": 5.0,
+    "resets_at": "2026-12-19T04:20:00Z"
+  },
+  "seven_day_oauth_apps": null,
+  "extra_usage": {
+    "is_enabled": true,
+    "monthly_limit": 5000,
+    "used_credits": 1250.5,
+    "utilization": 25.01,
+    "currency": "USD"
+  }
+}

@@ -1,0 +1,4 @@
+{"timestamp": "2026-12-13T09:00:00Z", "event": "turn", "usage": {"input_tokens": 400, "output_tokens": 120, "total_tokens": 520}}
+{"timestamp": "2026-12-02T09:00:00Z", "event": "turn", "token_usage": {"input": 200, "output": 80}}
+{"timestamp": "2026-12-13T10:00:00Z", "event": "info", "message": "no token counts on this line"}
+not-json-line-ignored

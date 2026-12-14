@@ -1,0 +1,16 @@
+{
+  "buckets": [
+    {
+      "modelId": "gemini-2.5-pro",
+      "tokenType": "REQUESTS",
+      "remainingFraction": 0.85,
+      "resetTime": "2026-12-15T00:00:00Z"
+    },
+    {
+      "modelId": "claude-sonnet-4-5",
+      "tokenType": "REQUESTS",
+      "remainingFraction": 0.6,
+      "resetTime": "2026-12-15T03:00:00Z"
+    }
+  ]
+}

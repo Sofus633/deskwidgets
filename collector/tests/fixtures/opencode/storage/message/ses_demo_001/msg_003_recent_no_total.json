@@ -1,0 +1,18 @@
+{
+  "id": "msg_demo_003",
+  "sessionID": "ses_demo_001",
+  "role": "assistant",
+  "modelID": "demo-model-b",
+  "providerID": "demo-provider",
+  "created_at": "2026-12-14T10:00:00Z",
+  "cost": 0.005111,
+  "tokens": {
+    "input": 600,
+    "output": 400,
+    "reasoning": 150,
+    "cache": {
+      "read": 5000,
+      "write": 50
+    }
+  }
+}
